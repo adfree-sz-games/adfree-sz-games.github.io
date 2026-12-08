@@ -450,7 +450,7 @@
 
       <template x-for="game in filteredGames">
         <div class="box" :id="game.id">
-          <a :href="game.url">
+          <a x-bind="{ href: game.url }">
             <img
               fetchpriority="low"
               class="ImageForGame"
