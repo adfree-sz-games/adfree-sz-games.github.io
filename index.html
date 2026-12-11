@@ -448,6 +448,14 @@
         </a>
       </div>
 
+      <div class="box" id="Roblox" x-show="shouldShow('Roblox')">
+        <a href="/roblox.html">
+          <img class="ImageForGame" src="/cover/roblox.jpeg" alt="Roblox - SZ Games" />
+
+          <div class="textover">Roblox <span> - SZ Games</span></div>
+        </a>
+      </div>
+
       <template x-for="game in filteredGames">
         <div class="box" :id="game.id">
           <a :href="game.url">
